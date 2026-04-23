@@ -29,6 +29,7 @@ function depositBTC(btcValue, wallet) {
     if(!wallet.locked){
         let valor = Math.floor(btcValue * CONVERSION_FACTOR);
         wallet.satoshiCredits += valor;
+        
 
     }
 }
